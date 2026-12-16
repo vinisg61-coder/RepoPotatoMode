@@ -1,0 +1,16 @@
+# Normaliza arquivos de texto para LF no repositório.
+# Os instaladores .sh e .run precisam de LF para funcionar no Linux/Steam Deck.
+* text=auto eol=lf
+*.sh text eol=lf
+*.run text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binários (nunca converter)
+*.exe binary
+*.dll binary
+*.ico binary
+*.png binary
+*.gz binary
+*.tar.gz binary

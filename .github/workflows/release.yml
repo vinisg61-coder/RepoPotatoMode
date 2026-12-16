@@ -1,0 +1,49 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    name: Publicar Release ${{ github.ref_name }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Conferir checksums dos artefatos
+        working-directory: docs/downloads
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Criar ou atualizar a Release com os downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          assets=(
+            docs/downloads/RepoPotatoMode-Setup-*.exe
+            docs/downloads/RepoPotatoMode-Linux-x64-*.tar.gz
+            docs/downloads/RepoPotatoMode-Linux-x64-*.run
+            docs/downloads/RepoPotatoMode-*.dll
+            docs/downloads/SHA256SUMS.txt
+          )
+          if [ "${#assets[@]}" -eq 0 ]; then
+            echo "Nenhum artefato encontrado em docs/downloads" >&2
+            exit 1
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${assets[@]}" --clobber
+          else
+            gh release create "$TAG" "${assets[@]}" \
+              --title "Repo Potato Mode $TAG" \
+              --generate-notes \
+              --verify-tag
+          fi

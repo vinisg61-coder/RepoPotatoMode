@@ -1,0 +1,4 @@
+73a00a141dd7ff67aa4befb4db02368faa2aa9d69b5d670aab2ccc72c8dfd9bd  RepoPotatoMode-Setup-1.0.0.exe
+209c99f37a34e463030c78207c10623e9101f0f75a7a25b26e57750982ffffaa  RepoPotatoMode-Linux-x64-1.0.0.tar.gz
+0f81069ac8006d1f3e7ab79d6d2e1f9097c9217827bf735ad5483d67f2e71760  RepoPotatoMode-Linux-x64-1.0.0.run
+26d71dcf4d15f2ba9cf3e969ab2c4b637c203eecac683c64143de9659cc3ddfe  RepoPotatoMode-1.0.0.dll

@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repo Potato Mode — Modo batata para R.E.P.O. | Download grátis</title>
+  <meta name="description" content="Repo Potato Mode: deixe o R.E.P.O. jogável em PCs fracos com tela cheia esticada de verdade, shaders leves e 100% client-side. Download grátis para Windows e Linux/Steam Deck (Proton).">
+  <meta name="theme-color" content="#070b14">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Repo Potato Mode — R.E.P.O. em modo batata">
+  <meta property="og:description" content="Tela cheia esticada de verdade, shaders leves e multiplayer seguro. Grátis e open source para Windows e Linux/Proton.">
+  <meta property="og:url" content="https://vinisg61-coder.github.io/RepoPotatoMode/">
+  <meta property="og:image" content="https://vinisg61-coder.github.io/RepoPotatoMode/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Repo Potato Mode — início">
+        <img src="assets/icon-256.png" alt="" width="40" height="40">
+        <span class="brand-name">Repo Potato <span class="brand-accent">Mode</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#instalacao">Instalação</a>
+        <a href="#atalhos">Atalhos</a>
+        <a href="#configuracao">Configuração</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-github" href="https://github.com/vinisg61-coder/RepoPotatoMode" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6.02 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge reveal"><span class="badge-dot"></span> v1.0.0 · BepInEx 5 · Client-side</span>
+          <h1 class="reveal delay-1">R.E.P.O. em <span class="grad">modo batata</span>. Sem travar, sem barras pretas.</h1>
+          <p class="lead reveal delay-2">O <strong>Repo Potato Mode</strong> reduz resolução, shaders, sombras, pós-processamento, luzes e partículas — e estica o buffer baixo em <strong>tela cheia de verdade</strong>. Feito para PCs fracos, seguro para jogar online.</p>
+
+          <div class="hero-actions reveal delay-3">
+            <a class="btn btn-primary" href="downloads/RepoPotatoMode-Setup-1.0.0.exe" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.3L21 2.6v8.9h-9.4V4.2ZM3 12.6h7.5v7.1L3 18.5v-5.9Zm8.6 0H21v8.9l-9.4-1.6v-7.3Z"/></svg>
+              Baixar para Windows
+              <span class="btn-sub">.exe · 2,5 MB</span>
+            </a>
+            <a class="btn btn-secondary" href="downloads/RepoPotatoMode-Linux-x64-1.0.0.run" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2c-1.7 0-2.7 1.7-2.6 3.7.1 1.3-.1 1.9-.8 2.9C7.4 10.1 6 12.5 6 15.1c0 1 .4 1.4-.4 2.3-.7.8-.3 1.6.7 1.7 1.2.2 1.8-.3 2.5.3.8.6 1.8.6 3.2.6s2.4 0 3.2-.6c.7-.6 1.3-.1 2.5-.3 1-.1 1.4-.9.7-1.7-.8-.9-.4-1.3-.4-2.3 0-2.6-1.4-5-2.6-6.5-.7-1-.9-1.6-.8-2.9C14.7 3.7 13.7 2 12 2Zm-1.5 3.1a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Zm3 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6ZM10.2 8.4c.7-.2 1.1.1 1.8.1s1.1-.3 1.8-.1c.8.2 1.5 1.1 1.5 1.1s-1 .4-1.9.1c-.5-.2-.9-.5-1.4-.5s-.9.3-1.4.5c-.9.3-1.9-.1-1.9-.1s.7-.9 1.5-1.1ZM9.2 16.4c.7-.4 1.7-.6 2.8-.6s2.1.2 2.8.6c-1 .8-4.6.8-5.6 0Z"/></svg>
+              Baixar para Linux / Steam Deck
+              <span class="btn-sub">.run · 0,9 MB</span>
+            </a>
+          </div>
+
+          <ul class="trust-list reveal delay-4">
+            <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.5 16.2 5.3 12l1.4-1.4 2.8 2.8 7.8-7.8L18.7 7 9.5 16.2Z"/></svg> Grátis e open source (MIT)</li>
+            <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.5 16.2 5.3 12l1.4-1.4 2.8 2.8 7.8-7.8L18.7 7 9.5 16.2Z"/></svg> BepInEx 5.4.23.6 incluído</li>
+            <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.5 16.2 5.3 12l1.4-1.4 2.8 2.8 7.8-7.8L18.7 7 9.5 16.2Z"/></svg> Não altera rede nem gameplay</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal delay-2" aria-label="Ilustração de uma tela em modo potato">
+          <div class="glow glow-one" aria-hidden="true"></div>
+          <div class="glow glow-two" aria-hidden="true"></div>
+
+          <div class="float-chip chip-status"><span class="pulse-dot"></span> F8 · modo ativo</div>
+          <div class="float-chip chip-res">640×360 <span>→</span> 1080p</div>
+          <div class="float-chip chip-nobar">sem barras pretas</div>
+
+          <div class="monitor">
+            <div class="screen">
+              <svg class="scene" viewBox="0 0 640 360" role="img" aria-label="Cena estilizada de jogo em baixa resolução com uma batata de óculos no centro">
+                <defs>
+                  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#071120"/>
+                    <stop offset=".58" stop-color="#0d2036"/>
+                    <stop offset="1" stop-color="#081423"/>
+                  </linearGradient>
+                  <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+                    <stop offset="0" stop-color="#ffd47a" stop-opacity=".95"/>
+                    <stop offset=".35" stop-color="#f5b94e" stop-opacity=".38"/>
+                    <stop offset="1" stop-color="#f5b94e" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="vignette" cx=".5" cy=".5" r=".72">
+                    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+                    <stop offset="1" stop-color="#000" stop-opacity=".62"/>
+                  </radialGradient>
+                  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#10263d"/>
+                    <stop offset="1" stop-color="#050b14"/>
+                  </linearGradient>
+                  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="9"/>
+                  </filter>
+                </defs>
+
+                <!-- parede e piso -->
+                <rect width="640" height="360" fill="url(#sky)"/>
+                <rect x="0" y="238" width="640" height="122" fill="url(#floor)"/>
+                <g stroke="#2b5378" stroke-opacity=".55" stroke-width="1.5">
+                  <path d="M0 250h640M0 266h640M0 286h640M0 312h640M0 344h640"/>
+                  <path d="M320 238 40 360M320 238 160 360M320 238 260 360M320 238 380 360M320 238 480 360M320 238 600 360"/>
+                </g>
+
+                <!-- paineis da parede -->
+                <g fill="#0b1a2c" stroke="#1c3550" stroke-width="2">
+                  <rect x="28" y="44" width="180" height="194" rx="4"/>
+                  <rect x="432" y="44" width="180" height="194" rx="4"/>
+                  <rect x="232" y="60" width="176" height="178" rx="4" fill="#0c1d32"/>
+                </g>
+                <g fill="#0f243b">
+                  <rect x="44" y="61" width="148" height="11" rx="2"/>
+                  <rect x="44" y="86" width="96" height="9" rx="2"/>
+                  <rect x="448" y="61" width="148" height="11" rx="2"/>
+                  <rect x="500" y="86" width="96" height="9" rx="2"/>
+                </g>
+
+                <!-- luz do teto -->
+                <rect x="298" y="22" width="44" height="7" rx="3" fill="#ffd989"/>
+                <ellipse cx="320" cy="54" rx="120" ry="64" fill="url(#lamp)"/>
+
+                <!-- caixas -->
+                <g>
+                  <rect x="54" y="198" width="64" height="48" fill="#4a3a25" stroke="#8a6c3d" stroke-width="3"/>
+                  <path d="M54 214h64M86 198v48" stroke="#8a6c3d" stroke-width="3"/>
+                  <rect x="122" y="214" width="44" height="32" fill="#3a2f22" stroke="#725b35" stroke-width="3"/>
+                  <rect x="500" y="196" width="70" height="50" fill="#233d5c" stroke="#3e6a98" stroke-width="3"/>
+                  <path d="M500 214h70M535 196v50" stroke="#3e6a98" stroke-width="3"/>
+                  <rect x="466" y="222" width="38" height="24" fill="#1b314b" stroke="#3e6a98" stroke-width="2"/>
+                </g>
+
+                <!-- sombra e personagem -->
+                <ellipse cx="320" cy="242" rx="78" ry="14" fill="#000" opacity=".45"/>
+                <circle cx="320" cy="166" r="72" fill="#b8f55a" opacity=".16" filter="url(#soft)"/>
+                <image href="assets/icon-256.png" x="252" y="96" width="136" height="136" preserveAspectRatio="xMidYMid meet" style="image-rendering: pixelated;"/>
+
+                <!-- mira -->
+                <g stroke="#d8ff8f" stroke-width="2" opacity=".8">
+                  <path d="M320 164v-9M320 208v-9M290 186h9M341 186h9"/>
+                  <circle cx="320" cy="186" r="3" fill="#d8ff8f" stroke="none"/>
+                </g>
+
+                <!-- HUD -->
+                <g font-family="ui-monospace, Consolas, monospace" font-weight="700">
+                  <rect x="18" y="16" width="164" height="30" rx="6" fill="#050b14" opacity=".72"/>
+                  <circle cx="34" cy="31" r="5" fill="#b8f55a"/>
+                  <text x="46" y="36" fill="#eaf5ff" font-size="15">POTATO MODE</text>
+
+                  <rect x="484" y="16" width="138" height="30" rx="6" fill="#050b14" opacity=".72"/>
+                  <text x="498" y="36" fill="#b8f55a" font-size="14">640 × 360</text>
+
+                  <rect x="18" y="314" width="192" height="30" rx="6" fill="#050b14" opacity=".72"/>
+                  <text x="32" y="334" fill="#cfe0f5" font-size="13">SHADERS LEVES · 25% SCALE</text>
+
+                  <rect x="470" y="314" width="152" height="30" rx="6" fill="#050b14" opacity=".72"/>
+                  <text x="484" y="334" fill="#f6cf78" font-size="13">F8 ON · 60 FPS</text>
+                </g>
+
+                <rect width="640" height="360" fill="url(#vignette)"/>
+              </svg>
+              <div class="scanlines" aria-hidden="true"></div>
+            </div>
+            <div class="monitor-chin"><span></span><span></span><span></span></div>
+          </div>
+          <div class="monitor-stand" aria-hidden="true"></div>
+          <div class="monitor-base" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats reveal delay-4" role="list" aria-label="Números do mod">
+          <div class="stat" role="listitem"><strong>640×360</strong><span>resolução padrão, esticada de verdade</span></div>
+          <div class="stat" role="listitem"><strong>25%</strong><span>escala de renderização interna</span></div>
+          <div class="stat" role="listitem"><strong>4</strong><span>presets rápidos com F9 / F10</span></div>
+          <div class="stat" role="listitem"><strong>0</strong><span>alterações em rede, RPCs ou gameplay</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Por que usar</span>
+          <h2>Tudo que você precisa para rodar em uma batata</h2>
+          <p>O pacote <strong>Modo Sobrevivência / HD 2000</strong> já vem ativo por padrão. Cada opção pode ser desligada individualmente e restaura o que mudou.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M3 4h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm1 2v9h16V6H4Zm5 13h6v2H9v-2Z"/></svg>
+            </div>
+            <h3>Tela cheia esticada real</h3>
+            <p>O buffer baixo ocupa 100% do monitor sem barras pretas e sem FSR. Tenta <code>ExclusiveFullScreen</code> e, se o driver recusar, cai automaticamente para <code>FullScreenWindow</code> com o buffer baixo esticado.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="m12 2 2.2 5.1L20 8.3l-3.9 3.9.9 5.8-5-2.7-5 2.7.9-5.8L4 8.3l5.8-1.2L12 2Zm0 3.5-1.2 2.8-3 .6 2.1 2.1-.5 3.1L12 12.7l2.6 1.4-.5-3.1 2.1-2.1-3-.6L12 5.5Z"/></svg>
+            </div>
+            <h3>Shaders ultra-leves</h3>
+            <p>Shaders pesados viram <code>Legacy Shaders/Diffuse</code> (ou o shader leve disponível), mantendo textura e cor. Sombras, pós-processamento, partículas e neblina são desligados com segurança.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>
+            </div>
+            <h3>Feito para PCs fracos</h3>
+            <p><code>RenderScale = 0.25</code>, mipmaps no nível 5, LOD 0.05, sem luzes dinâmicas nem reflexos, câmera com alcance de 35 m e ambiente plano. É o pacote completo de sobrevivência.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 2.2 6 2.3V11c0 4-2.6 7.5-6 8.9C8.6 18.5 6 15 6 11V6.5l6-2.3Zm-1 4.3-3 3 1.4 1.4L11 11.3l3.6 3.6L16 13.5 11 8.5Z"/></svg>
+            </div>
+            <h3>Client-side e seguro no multiplayer</h3>
+            <p>Não altera rede, RPCs, física nem lógica do jogo. Cada jogador vê apenas o próprio downgrade — os outros continuam vendo seu personagem normalmente.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7Z"/></svg>
+            </div>
+            <h3>Restaura tudo ao desligar</h3>
+            <p>Materiais originais, sombras, luzes, reflexos, ambiente, câmeras, pós-processamento, configurações gráficas e resolução/modo de tela ficam em snapshots. Aperte <kbd>F8</kbd> e tudo volta.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6v2h3v2H7v-2h3v-2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v9h16V6H4Zm2 2h5v2H6V8Zm7 0h5v2h-5V8Zm-7 3h4v2H6v-2Zm6 0h6v2h-6v-2Z"/></svg>
+            </div>
+            <h3>Atalhos e configuração ao vivo</h3>
+            <p><kbd>F8</kbd> liga/desliga, <kbd>F9</kbd>/<kbd>F10</kbd> trocam o preset, <kbd>F11</kbd> alterna tela cheia esticada e janela. O <code>RepoPotatoMode.cfg</code> é recarregado sozinho a cada 2 segundos.</p>
+          </article>
+        </div>
+
+        <div class="notice">
+          <div class="notice-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-2h2v2Zm0-4h-2V7h2v6Z"/></svg>
+          </div>
+          <div>
+            <h3>Novidade na v1.0.0: olhos e cabeça do jogador não aparecem mais</h3>
+            <p>O jogo esconde o visual do próprio jogador com <code>ShadowCastingMode.ShadowsOnly</code> e a layer <code>PlayerVisualsLocal</code>. O mod agora preserva esse estado (e nunca converte <code>ShadowsOnly</code> em <code>Off</code>), então os olhos/cabeça não ficam gigantes e cinzas na frente da câmera.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section class="section section-alt" id="downloads">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Downloads</span>
+          <h2>Baixe a versão para o seu PC</h2>
+          <p>Versão <strong>1.0.0</strong> · 16/12/2026 · BepInEx 5.4.23.6 incluído nos instaladores. Todos os arquivos estão hospedados neste próprio site.</p>
+        </div>
+
+        <div class="dl-grid">
+          <article class="card dl-card dl-featured">
+            <div class="dl-top">
+              <div class="os-icon windows" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.3L21 2.6v8.9h-9.4V4.2ZM3 12.6h7.5v7.1L3 18.5v-5.9Zm8.6 0H21v8.9l-9.4-1.6v-7.3Z"/></svg>
+              </div>
+              <span class="pill pill-lime">Recomendado</span>
+            </div>
+            <h3>Windows 10 / 11</h3>
+            <p class="dl-desc">Instalador automático com BepInEx 5.4.23.6. Encontra o R.E.P.O. nas bibliotecas do Steam, instala o plugin e pode ser desinstalado pelas Configurações do Windows.</p>
+            <a class="btn btn-primary btn-block" href="downloads/RepoPotatoMode-Setup-1.0.0.exe" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3v11.2l3.6-3.6L17 12l-5 5-5-5 1.4-1.4L12 14.2V3h0ZM5 19h14v2H5v-2Z"/></svg>
+              Baixar instalador (.exe)
+            </a>
+            <dl class="file-meta">
+              <div><dt>Arquivo</dt><dd>RepoPotatoMode-Setup-1.0.0.exe</dd></div>
+              <div><dt>Tamanho</dt><dd>2,5 MB (2.654.819 bytes)</dd></div>
+              <div><dt>Compatibilidade</dt><dd>Instalador roda do Windows 7 SP1 ao 11 · o jogo exige Windows 10 64-bit</dd></div>
+            </dl>
+            <details class="hash-details">
+              <summary>Ver SHA-256</summary>
+              <div class="hash-row"><code>73a00a141dd7ff67aa4befb4db02368faa2aa9d69b5d670aab2ccc72c8dfd9bd</code><button class="copy-btn" type="button" data-copy="73a00a141dd7ff67aa4befb4db02368faa2aa9d69b5d670aab2ccc72c8dfd9bd" aria-label="Copiar SHA-256 do instalador Windows"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg></button></div>
+            </details>
+          </article>
+
+          <article class="card dl-card">
+            <div class="dl-top">
+              <div class="os-icon linux" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2c-1.7 0-2.7 1.7-2.6 3.7.1 1.3-.1 1.9-.8 2.9C7.4 10.1 6 12.5 6 15.1c0 1 .4 1.4-.4 2.3-.7.8-.3 1.6.7 1.7 1.2.2 1.8-.3 2.5.3.8.6 1.8.6 3.2.6s2.4 0 3.2-.6c.7-.6 1.3-.1 2.5-.3 1-.1 1.4-.9.7-1.7-.8-.9-.4-1.3-.4-2.3 0-2.6-1.4-5-2.6-6.5-.7-1-.9-1.6-.8-2.9C14.7 3.7 13.7 2 12 2Zm-1.5 3.1a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Zm3 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6ZM10.2 8.4c.7-.2 1.1.1 1.8.1s1.1-.3 1.8-.1c.8.2 1.5 1.1 1.5 1.1s-1 .4-1.9.1c-.5-.2-.9-.5-1.4-.5s-.9.3-1.4.5c-.9.3-1.9-.1-1.9-.1s.7-.9 1.5-1.1ZM9.2 16.4c.7-.4 1.7-.6 2.8-.6s2.1.2 2.8.6c-1 .8-4.6.8-5.6 0Z"/></svg>
+              </div>
+              <span class="pill">Steam Deck compatível</span>
+            </div>
+            <h3>Linux / Steam Deck</h3>
+            <p class="dl-desc">R.E.P.O. não tem versão nativa para Linux: roda pelo <strong>Proton</strong>. Este instalador único (<code>.run</code>) detecta a pasta do jogo nas bibliotecas do Steam e instala BepInEx + plugin para usar com Proton.</p>
+            <a class="btn btn-secondary btn-block" href="downloads/RepoPotatoMode-Linux-x64-1.0.0.run" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3v11.2l3.6-3.6L17 12l-5 5-5-5 1.4-1.4L12 14.2V3h0ZM5 19h14v2H5v-2Z"/></svg>
+              Baixar instalador (.run)
+            </a>
+            <p class="dl-alt">Prefere manual? <a href="downloads/RepoPotatoMode-Linux-x64-1.0.0.tar.gz" download>Baixe o .tar.gz</a> com <code>install.sh</code>.</p>
+            <dl class="file-meta">
+              <div><dt>Arquivo</dt><dd>RepoPotatoMode-Linux-x64-1.0.0.run</dd></div>
+              <div><dt>Tamanho</dt><dd>0,9 MB (908.271 bytes) · .tar.gz: 656 KB</dd></div>
+              <div><dt>Requisito</dt><dd>Opção de inicialização <code>WINEDLLOVERRIDES="winhttp=n,b" %command%</code></dd></div>
+            </dl>
+            <details class="hash-details">
+              <summary>Ver SHA-256</summary>
+              <div class="hash-row"><code>0f81069ac8006d1f3e7ab79d6d2e1f9097c9217827bf735ad5483d67f2e71760</code><button class="copy-btn" type="button" data-copy="0f81069ac8006d1f3e7ab79d6d2e1f9097c9217827bf735ad5483d67f2e71760" aria-label="Copiar SHA-256 do instalador Linux"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg></button></div>
+            </details>
+          </article>
+
+          <article class="card dl-card">
+            <div class="dl-top">
+              <div class="os-icon manual" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4Zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4Z"/></svg>
+              </div>
+              <span class="pill">Avançado</span>
+            </div>
+            <h3>Plugin avulso</h3>
+            <p class="dl-desc">Só o <code>RepoPotatoMode.dll</code> (61 KB), para quem já usa BepInEx 5, Thunderstore/r2modman ou instalação manual. Copie para <code>BepInEx/plugins/</code>.</p>
+            <a class="btn btn-ghost btn-block" href="downloads/RepoPotatoMode-1.0.0.dll" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3v11.2l3.6-3.6L17 12l-5 5-5-5 1.4-1.4L12 14.2V3h0ZM5 19h14v2H5v-2Z"/></svg>
+              Baixar DLL (RepoPotatoMode-1.0.0.dll)
+            </a>
+            <dl class="file-meta">
+              <div><dt>Arquivo</dt><dd>RepoPotatoMode-1.0.0.dll</dd></div>
+              <div><dt>Tamanho</dt><dd>62.976 bytes (61,5 KB)</dd></div>
+              <div><dt>Requer</dt><dd>BepInEx 5.x já instalado (não incluído)</dd></div>
+            </dl>
+            <details class="hash-details">
+              <summary>Ver SHA-256</summary>
+              <div class="hash-row"><code>26d71dcf4d15f2ba9cf3e969ab2c4b637c203eecac683c64143de9659cc3ddfe</code><button class="copy-btn" type="button" data-copy="26d71dcf4d15f2ba9cf3e969ab2c4b637c203eecac683c64143de9659cc3ddfe" aria-label="Copiar SHA-256 da DLL"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg></button></div>
+            </details>
+          </article>
+        </div>
+
+        <div class="dl-foot">
+          <p>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 2.2 6 2.3V11c0 4-2.6 7.5-6 8.9C8.6 18.5 6 15 6 11V6.5l6-2.3Z"/></svg>
+            Confira os checksums de todos os arquivos em <a href="downloads/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>.
+          </p>
+          <p class="fineprint">O instalador do Windows foi gerado com Inno Setup 6.7.4 e roda do Windows 7 SP1 ao 11 (64 bits). O R.E.P.O. em si exige Windows 10 64-bit conforme a página da Steam.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALACAO -->
+    <section class="section" id="instalacao">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Passo a passo</span>
+          <h2>Instalação em menos de um minuto</h2>
+          <p>Feche o R.E.P.O. antes de instalar. O BepInEx só é adicionado se ainda não existir — outros mods e configurações são preservados.</p>
+        </div>
+
+        <div class="install-card card">
+          <div class="tabs" role="tablist" aria-label="Sistema operacional">
+            <button class="tab is-active" id="tab-windows" type="button" role="tab" aria-selected="true" aria-controls="panel-windows">Windows 10 / 11</button>
+            <button class="tab" id="tab-linux" type="button" role="tab" aria-selected="false" aria-controls="panel-linux" tabindex="-1">Linux / Steam Deck</button>
+            <button class="tab" id="tab-manual" type="button" role="tab" aria-selected="false" aria-controls="panel-manual" tabindex="-1">Manual</button>
+          </div>
+
+          <div class="tab-panel" id="panel-windows" role="tabpanel" aria-labelledby="tab-windows">
+            <div class="install-grid">
+              <ol class="steps">
+                <li>
+                  <strong>Feche o R.E.P.O.</strong>
+                  <p>O instalador detecta se o jogo está aberto e pede para fechar antes de continuar.</p>
+                </li>
+                <li>
+                  <strong>Execute o instalador</strong>
+                  <p>Baixe o <code>RepoPotatoMode-Setup-1.0.0.exe</code> e execute. Aceite o pedido do Windows (UAC) — ele escreve na pasta do jogo.</p>
+                </li>
+                <li>
+                  <strong>Confirme a pasta do R.E.P.O.</strong>
+                  <p>O instalador procura nas bibliotecas do Steam (incluindo discos extras). Se preferir, selecione a pasta que contém <code>REPO.exe</code> e <code>REPO_Data</code>.</p>
+                </li>
+                <li>
+                  <strong>Abra o jogo e pronto</strong>
+                  <p>O modo Potato já inicia ativo. Use <kbd>F8</kbd> para ligar/desligar, <kbd>F9</kbd>/<kbd>F10</kbd> para presets e <kbd>F11</kbd> para tela cheia esticada ↔ janela.</p>
+                </li>
+              </ol>
+              <div class="side-box">
+                <h4>O que o instalador faz</h4>
+                <ul class="check-list">
+                  <li>Instala o BepInEx 5.4.23.6 (Windows x64) somente se ainda não existir.</li>
+                  <li>Preserva <code>BepInEx/config</code>, <code>plugins</code> e outros mods já instalados.</li>
+                  <li>Coloca <code>RepoPotatoMode.dll</code> em <code>BepInEx\plugins\</code>.</li>
+                  <li>Cria um desinstalador em <em>Configurações &gt; Aplicativos &gt; Repo Potato Mode</em>, que remove só o plugin e o <code>RepoPotatoMode.cfg</code>.</li>
+                </ul>
+                <div class="mini-note">
+                  <strong>Não quer instalar? (manual)</strong>
+                  <p>Baixe o BepInEx 5 (Windows x64), extraia na pasta do R.E.P.O. e copie a DLL para <code>BepInEx\plugins\</code>. Funciona igual.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-linux" role="tabpanel" aria-labelledby="tab-linux" hidden>
+            <div class="install-grid">
+              <ol class="steps">
+                <li>
+                  <strong>Baixe e execute o instalador</strong>
+                  <p>Não é um AppImage porque o R.E.P.O. não tem build nativo para Linux — ele roda via <strong>Proton</strong>, e o mod precisa ser injetado na pasta do jogo. O <code>.run</code> é um instalador autoextraível para terminal:</p>
+                  <div class="code-block">
+                    <button class="copy-btn code-copy" type="button" data-copy="chmod +x RepoPotatoMode-Linux-x64-1.0.0.run &amp;&amp; ./RepoPotatoMode-Linux-x64-1.0.0.run" aria-label="Copiar comandos de instalação Linux">Copiar</button>
+                    <pre><code>chmod +x RepoPotatoMode-Linux-x64-1.0.0.run
+./RepoPotatoMode-Linux-x64-1.0.0.run</code></pre>
+                  </div>
+                  <p class="muted">No Steam Deck, faça isso no modo Desktop. Se a pasta do jogo não for encontrada, passe <code>--game-dir "/caminho/steamapps/common/REPO"</code>. O <code>.tar.gz</code> traz o mesmo instalador em <code>install.sh</code>.</p>
+                </li>
+                <li>
+                  <strong>Adicione a opção de inicialização no Steam</strong>
+                  <p>O Proton ignora o <code>winhttp.dll</code> local por padrão. Clique com o botão direito em <strong>R.E.P.O.</strong> &gt; <strong>Propriedades</strong> &gt; <strong>Opções de Inicialização</strong> e cole:</p>
+                  <div class="code-block">
+                    <button class="copy-btn code-copy" type="button" data-copy='WINEDLLOVERRIDES="winhttp=n,b" %command%' aria-label="Copiar opção de inicialização do Steam">Copiar</button>
+                    <pre><code>WINEDLLOVERRIDES="winhttp=n,b" %command%</code></pre>
+                  </div>
+                </li>
+                <li>
+                  <strong>Inicie pelo Steam (Proton) e pronto</strong>
+                  <p>O modo Potato já inicia ativo. Confira em <code>BepInEx/LogOutput.log</code> se o plugin foi carregado. Para desinstalar, execute o <code>.run</code> (ou <code>install.sh</code>) com <code>--uninstall</code>.</p>
+                </li>
+              </ol>
+              <div class="side-box">
+                <h4>Por que Linux usa Proton + BepInEx Windows?</h4>
+                <p>O R.E.P.O. só existe para Windows na Steam. No Linux/Steam Deck o Steam usa Proton (Wine) para rodá-lo, então o BepInEx 5 para Windows é o que funciona dentro do prefixo. O instalador copia os arquivos para a pasta compartilhada do jogo e a opção <code>WINEDLLOVERRIDES</code> faz o Proton carregar o <code>winhttp.dll</code> do BepInEx.</p>
+                <ul class="check-list">
+                  <li>Funciona em Steam nativo, Flatpak e Snap.</li>
+                  <li>Detecta bibliotecas extras em <code>libraryfolders.vdf</code>.</li>
+                  <li>Arquivos do BepInEx já existentes são preservados.</li>
+                  <li>Validado em ambiente bash (instalação, atualização e desinstalação); teste no seu Steam Deck e relate problemas no GitHub.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-manual" role="tabpanel" aria-labelledby="tab-manual" hidden>
+            <div class="install-grid">
+              <ol class="steps">
+                <li>
+                  <strong>Tenha o BepInEx 5 instalado</strong>
+                  <p>Baixe o <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6" target="_blank" rel="noopener">BepInEx 5.4.23.6</a> (Windows x64) e extraia o conteúdo na pasta do R.E.P.O., onde fica <code>REPO.exe</code>.</p>
+                </li>
+                <li>
+                  <strong>Copie o plugin</strong>
+                  <p>Baixe <code>RepoPotatoMode-1.0.0.dll</code> e coloque em:</p>
+                  <div class="code-block">
+                    <button class="copy-btn code-copy" type="button" data-copy="BepInEx/plugins/" aria-label="Copiar caminho da pasta de plugins">Copiar</button>
+                    <pre><code>BepInEx/plugins/RepoPotatoMode.dll</code></pre>
+                  </div>
+                </li>
+                <li>
+                  <strong>Inicie o jogo</strong>
+                  <p>Se estiver no Linux/Proton, não esqueça a opção <code>WINEDLLOVERRIDES="winhttp=n,b" %command%</code> nas propriedades do Steam. No Windows, basta iniciar pelo Steam.</p>
+                </li>
+              </ol>
+              <div class="side-box">
+                <h4>Para quem é esta opção?</h4>
+                <p>Para quem já usa gerenciadores de mods ou quer controle total sobre a instalação. O plugin é um único DLL e não precisa de dependências extras além do BepInEx 5.</p>
+                <div class="mini-note">
+                  <strong>Atualizando?</strong>
+                  <p>Substitua o DLL antigo pelo novo com o jogo fechado. Sua configuração em <code>BepInEx/config/RepoPotatoMode.cfg</code> é mantida.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATALHOS E PRESETS -->
+    <section class="section section-alt" id="atalhos">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Controles</span>
+          <h2>Atalhos na ponta dos dedos</h2>
+          <p>Funciona em qualquer cena do jogo, sem menus. Um aviso discreto aparece no canto superior esquerdo por 2 segundos a cada ajuste.</p>
+        </div>
+
+        <div class="shortcut-layout">
+          <div class="keys-grid">
+            <div class="key-card card">
+              <span class="keycap">F8</span>
+              <h3>Liga / desliga</h3>
+              <p>Ativa ou desativa o modo Potato em tempo real. Ao desligar, restaura todos os valores originais capturados.</p>
+            </div>
+            <div class="key-card card">
+              <span class="keycap">F9</span>
+              <h3>Preset anterior</h3>
+              <p>Volta um preset de resolução 16:9 e já aplica em tela cheia esticada, salvando no <code>.cfg</code>.</p>
+            </div>
+            <div class="key-card card">
+              <span class="keycap">F10</span>
+              <h3>Próximo preset</h3>
+              <p>Avança no ciclo circular de presets. O padrão de fábrica é <strong>640×360</strong>.</p>
+            </div>
+            <div class="key-card card">
+              <span class="keycap">F11</span>
+              <h3>Tela cheia ↔ janela</h3>
+              <p>Alterna entre Tela Cheia Esticada (<code>FullscreenStretch = true</code>) e janela no mesmo tamanho baixo.</p>
+            </div>
+          </div>
+
+          <div class="card preset-card">
+            <div class="preset-head">
+              <h3>Presets 16:9</h3>
+              <span class="pill">ciclo F9 / F10</span>
+            </div>
+            <table class="preset-table">
+              <thead>
+                <tr><th>Preset</th><th>Pixels</th><th>Escala interna*</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><kbd>320×180</kbd></td><td>57.600</td><td>80×45</td></tr>
+                <tr><td><kbd>426×240</kbd></td><td>102.240</td><td>106×60</td></tr>
+                <tr class="is-default"><td><kbd>640×360</kbd> <span class="default-tag">padrão</span></td><td>230.400</td><td>160×90</td></tr>
+                <tr><td><kbd>854×480</kbd></td><td>409.920</td><td>213×120</td></tr>
+              </tbody>
+            </table>
+            <p class="table-note">* Com <code>RenderScale = 0.25</code>. A resolução interna é sempre ampliada para o buffer alvo e o buffer é esticado para o monitor inteiro.</p>
+            <div class="preset-foot">
+              <span>Sem barras pretas: <code>Camera.main.rect = (0,0,1,1)</code></span>
+              <span>Fallback automático: <code>ExclusiveFullScreen</code> → <code>FullScreenWindow</code></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFIGURACAO -->
+    <section class="section" id="configuracao">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Configuração</span>
+          <h2>Do seu jeito, sem reiniciar o jogo</h2>
+          <p>Edite <code>BepInEx/config/RepoPotatoMode.cfg</code> (criado no primeiro início) e salve. O plugin verifica o arquivo a cada 2 segundos e aplica as mudanças na hora.</p>
+        </div>
+
+        <div class="config-grid">
+          <div class="code-block config-code">
+            <button class="copy-btn code-copy" type="button" data-copy="[General]&#10;EnabledOnStartup = true&#10;ToggleKey = F8&#10;&#10;[Graphics]&#10;TextureMipmapLimit = 5&#10;LodBias = 0.05&#10;DisableShadows = true&#10;DisablePostProcessing = true&#10;DisableParticlesAndFog = true&#10;RenderScale = 0.25&#10;ReplaceHeavyShaders = true&#10;DisableDynamicLights = true&#10;ForceLowWindowRes = true&#10;TargetWidth = 640&#10;TargetHeight = 360&#10;FullscreenStretch = true" aria-label="Copiar configuração padrão">Copiar</button>
+            <pre><code><span class="c-sec">[General]</span>
+EnabledOnStartup = <span class="c-val">true</span>
+ToggleKey = <span class="c-val">F8</span>
+
+<span class="c-sec">[Graphics]</span>
+TextureMipmapLimit = <span class="c-val">5</span>
+LodBias = <span class="c-val">0.05</span>
+DisableShadows = <span class="c-val">true</span>
+DisablePostProcessing = <span class="c-val">true</span>
+DisableParticlesAndFog = <span class="c-val">true</span>
+RenderScale = <span class="c-val">0.25</span>
+ReplaceHeavyShaders = <span class="c-val">true</span>
+DisableDynamicLights = <span class="c-val">true</span>
+ForceLowWindowRes = <span class="c-val">true</span>
+TargetWidth = <span class="c-val">640</span>
+TargetHeight = <span class="c-val">360</span>
+FullscreenStretch = <span class="c-val">true</span></code></pre>
+          </div>
+
+          <div class="config-notes">
+            <h3>Dicas rápidas</h3>
+            <ul class="check-list">
+              <li><strong>Menos agressivo:</strong> aumente <code>RenderScale</code> (até <code>1.0</code>), diminua <code>TextureMipmapLimit</code> (até <code>0</code>) ou use <code>800×450</code> em <code>TargetWidth</code>/<code>TargetHeight</code>.</li>
+              <li><strong>Máximo desempenho:</strong> mantenha <code>ReplaceHeavyShaders</code>, <code>DisableDynamicLights</code> e <code>ForceLowWindowRes</code> em <code>true</code>.</li>
+              <li><strong>Só reduzir sem esticar:</strong> use <code>FullscreenStretch = false</code> (ou <kbd>F11</kbd>) para rodar em janela no mesmo tamanho baixo.</li>
+              <li><strong>Desligar uma opção</strong> restaura imediatamente apenas o que aquela categoria alterou.</li>
+              <li><code>EnabledOnStartup</code> só é lido ao abrir o jogo; as demais opções e a tecla de toggle recarregam em até 2 s.</li>
+            </ul>
+            <details class="options-details">
+              <summary>Ver todas as opções e valores padrão</summary>
+              <div class="table-wrap">
+                <table class="options-table">
+                  <thead><tr><th>Opção</th><th>Padrão</th><th>Efeito</th></tr></thead>
+                  <tbody>
+                    <tr><td><code>EnabledOnStartup</code></td><td><code>true</code></td><td>Ativa o modo automaticamente ao abrir o jogo.</td></tr>
+                    <tr><td><code>ToggleKey</code></td><td><code>F8</code></td><td>Tecla que liga/desliga o modo.</td></tr>
+                    <tr><td><code>TextureMipmapLimit</code></td><td><code>5</code></td><td>Limite global de mipmaps (0 = resolução cheia; 6 = mais borrado).</td></tr>
+                    <tr><td><code>LodBias</code></td><td><code>0.05</code></td><td>Viés global de LOD (faixa 0.05–2; o Unity aplica no mínimo 0.1).</td></tr>
+                    <tr><td><code>DisableShadows</code></td><td><code>true</code></td><td>Desliga sombras globais, nas luzes e nos volumes de pós-processamento.</td></tr>
+                    <tr><td><code>DisablePostProcessing</code></td><td><code>true</code></td><td>Desliga PPv2/URP, volumes e efeitos de câmera associados.</td></tr>
+                    <tr><td><code>DisableParticlesAndFog</code></td><td><code>true</code></td><td>Desliga emissão/renderização de partículas e a neblina.</td></tr>
+                    <tr><td><code>RenderScale</code></td><td><code>0.25</code></td><td>Escala da resolução interna (0.25 = 25%; 1.0 = 100%).</td></tr>
+                    <tr><td><code>ReplaceHeavyShaders</code></td><td><code>true</code></td><td>Troca shaders pesados por um shader leve e desliga sombras por Renderer, preservando o visual local do jogador.</td></tr>
+                    <tr><td><code>DisableDynamicLights</code></td><td><code>true</code></td><td>Desliga luzes Point/Spot e ReflectionProbe; força ambiente plano 0.55.</td></tr>
+                    <tr><td><code>ForceLowWindowRes</code></td><td><code>true</code></td><td>Ativa a resolução baixa alvo (tela cheia esticada ou janela, conforme FullscreenStretch).</td></tr>
+                    <tr><td><code>TargetWidth</code></td><td><code>640</code></td><td>Largura alvo (160–3840). Com altura 360 mantém 16:9.</td></tr>
+                    <tr><td><code>TargetHeight</code></td><td><code>360</code></td><td>Altura alvo (90–2160). Ex.: 180, 240, 360, 450, 480.</td></tr>
+                    <tr><td><code>FullscreenStretch</code></td><td><code>true</code></td><td>true = tela cheia esticada real; false = janela. F11 alterna e salva.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2>Perguntas frequentes</h2>
+          <p>Não achou o que procurava? Abra uma issue no <a href="https://github.com/vinisg61-coder/RepoPotatoMode/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Os olhos e a cabeça gigantes na frente da câmera foram corrigidos?</summary>
+            <p>Sim, na v1.0.0. O jogo esconde o visual do próprio jogador com <code>ShadowCastingMode.ShadowsOnly</code> e a layer <code>PlayerVisualsLocal</code>. Versões anteriores forçavam <code>ShadowCastingMode.Off</code> em todos os renderers, o que fazia a câmera desenhar os olhos/cabeça (e o shader sem textura os deixava cinzas). Agora o mod ignora renderers em <code>PlayerVisualsLocal</code>, nunca converte <code>ShadowsOnly</code> em <code>Off</code> e não sobrescreve esse estado ao restaurar.</p>
+          </details>
+          <details>
+            <summary>É seguro jogar em multiplayer? Pode dar banimento?</summary>
+            <p>O mod é 100% client-side: não altera rede, RPCs, física ou lógica de gameplay. Cada jogador aplica apenas o próprio downgrade visual. R.E.P.O. não possui anti-cheat conhecido, mas use mods por sua conta e risco e respeite as regras dos servidores/grupos em que joga. Este projeto não é afiliado à Semiwork.</p>
+          </details>
+          <details>
+            <summary>O instalador apaga meu BepInEx ou outros mods?</summary>
+            <p>Não. Os arquivos do BepInEx 5.4.23.6 só são copiados se ainda não existirem (<code>winhttp.dll</code>, <code>doorstop_config.ini</code>, <code>BepInEx/core/*</code> etc.), e pastas como <code>BepInEx/config</code>, <code>plugins</code> e <code>cache</code> não são tocadas. Ao desinstalar, apenas <code>RepoPotatoMode.dll</code> e <code>RepoPotatoMode.cfg</code> são removidos; se o BepInEx foi instalado pelo próprio instalador e não há outros arquivos, os arquivos registrados dele são removidos.</p>
+          </details>
+          <details>
+            <summary>Por que o Linux não é um AppImage?</summary>
+            <p>Porque o R.E.P.O. não tem versão nativa para Linux — ele roda como executável Windows dentro do Proton. Um AppImage não teria como se integrar sozinho à pasta do jogo no prefixo Proton/Steam. A alternativa é o instalador <code>.run</code> (ou o <code>.tar.gz</code> com <code>install.sh</code>), que detecta a biblioteca do Steam, instala o BepInEx 5 Windows + plugin na pasta do R.E.P.O. e orienta a adicionar <code>WINEDLLOVERRIDES="winhttp=n,b" %command%</code> nas opções de inicialização.</p>
+          </details>
+          <details>
+            <summary>Preciso fechar e abrir o jogo depois de instalar?</summary>
+            <p>Sim. O instalador pede que o R.E.P.O. esteja fechado para evitar arquivos em uso. Depois de instalar, abra o jogo normalmente pelo Steam; o plugin é carregado pelo BepInEx e já inicia ativo (a menos que <code>EnabledOnStartup = false</code>).</p>
+          </details>
+          <details>
+            <summary>Funciona no Windows 7 e 8.1?</summary>
+            <p>O instalador é gerado com Inno Setup 6.7.4 com versão mínima Windows 7 SP1 (64 bits), então deve rodar em Windows 7 SP1, 8, 8.1, 10 e 11. Já o R.E.P.O., segundo a Steam, exige Windows 10 64-bit — ou seja, o instalador é compatível, mas o jogo em si pode não rodar em versões anteriores. O plugin é código gerenciado .NET Standard 2.1/BepInEx 5, sem dependência adicional de sistema.</p>
+          </details>
+          <details>
+            <summary>O jogo atualizou e o mod parou de funcionar. E agora?</summary>
+            <p>Atualizações do R.E.P.O. podem mudar classes internas do Unity. Primeiro tente desativar e reativar com <kbd>F8</kbd> ou remova temporariamente <code>RepoPotatoMode.dll</code> de <code>BepInEx/plugins</code>. Depois verifique se há uma nova versão no GitHub. O log em <code>BepInEx/LogOutput.log</code> costuma indicar o erro.</p>
+          </details>
+          <details>
+            <summary>O que exatamente o modo faz com a tela?</summary>
+            <p>Com <code>ForceLowWindowRes = true</code> e <code>FullscreenStretch = true</code>, ele pede <code>ExclusiveFullScreen</code> em <code>TargetWidth×TargetHeight</code>. Se o driver não aceitar exatamente esse modo em ~0,5 s, cai automaticamente para <code>FullScreenWindow</code> no mesmo buffer baixo, que o Windows/DWM estica para o monitor inteiro. <code>Camera.main.rect</code> é fixado em <code>(0,0,1,1)</code> e componentes de aspecto/letterbox são desligados, então não sobram barras pretas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div>
+            <h2>Pronto para tirar o R.E.P.O. do forno?</h2>
+            <p>Baixe a v1.0.0, instale em segundos e aperte <kbd>F8</kbd> quando quiser voltar aos gráficos normais.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="downloads/RepoPotatoMode-Setup-1.0.0.exe" download>Baixar para Windows</a>
+            <a class="btn btn-secondary" href="downloads/RepoPotatoMode-Linux-x64-1.0.0.run" download>Baixar para Linux</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#topo" aria-label="Repo Potato Mode — voltar ao topo">
+          <img src="assets/icon-256.png" alt="" width="44" height="44">
+          <span class="brand-name">Repo Potato <span class="brand-accent">Mode</span></span>
+        </a>
+        <p>Modo “GT 1030 / Potato Mode” client-side para R.E.P.O. (BepInEx 5). Grátis, open source e feito para PCs fracos.</p>
+        <p class="footer-legal">Não afiliado, patrocinado ou endossado pela Semiwork. R.E.P.O. é marca de seus respectivos donos.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produto</h4>
+        <a href="#recursos">Recursos</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#instalacao">Instalação</a>
+        <a href="#atalhos">Atalhos e presets</a>
+        <a href="#configuracao">Configuração</a>
+      </div>
+      <div class="footer-col">
+        <h4>Projeto</h4>
+        <a href="https://github.com/vinisg61-coder/RepoPotatoMode" target="_blank" rel="noopener">Código no GitHub</a>
+        <a href="https://github.com/vinisg61-coder/RepoPotatoMode/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/vinisg61-coder/RepoPotatoMode/issues" target="_blank" rel="noopener">Reportar problema</a>
+        <a href="https://github.com/vinisg61-coder/RepoPotatoMode/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
+        <a href="https://github.com/vinisg61-coder/RepoPotatoMode/blob/main/LICENSE" target="_blank" rel="noopener">Licença MIT</a>
+      </div>
+      <div class="footer-col">
+        <h4>Créditos</h4>
+        <a href="https://github.com/BepInEx/BepInEx" target="_blank" rel="noopener">BepInEx 5.4.23.6</a>
+        <a href="https://jrsoftware.org/isinfo.php" target="_blank" rel="noopener">Inno Setup 6.7.4</a>
+        <a href="downloads/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="ano">2026</span> Repo Potato Mode contributors · Licença MIT</span>
+      <span>v1.0.0 · 16/12/2026 · Feito para PCs batata <span aria-hidden="true">🥔</span></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

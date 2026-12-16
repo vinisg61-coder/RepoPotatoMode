@@ -1,0 +1,123 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>RepoPotatoMode</AssemblyName>
+    <RootNamespace>RepoPotatoMode</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>RepoPotatoMode</Authors>
+    <Description>Modo "GT 1030 / Potato Mode" client-side para R.E.P.O. (BepInEx 5).</Description>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+
+  <!-- Pasta do jogo. Sobrescreva com -p:GameDir=... ou defina a variavel de ambiente REPO_GAME_DIR. -->
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == '' and '$(REPO_GAME_DIR)' != ''">$(REPO_GAME_DIR)</GameDir>
+    <GameDir Condition="'$(GameDir)' == '' and Exists('D:\SteamLibrary\steamapps\common\REPO\REPO_Data\Managed\UnityEngine.CoreModule.dll')">D:\SteamLibrary\steamapps\common\REPO</GameDir>
+    <GameDir Condition="'$(GameDir)' == '' and Exists('C:\Program Files (x86)\Steam\steamapps\common\REPO\REPO_Data\Managed\UnityEngine.CoreModule.dll')">C:\Program Files (x86)\Steam\steamapps\common\REPO</GameDir>
+    <GameDir Condition="'$(GameDir)' == '' and Exists('C:\Program Files\Steam\steamapps\common\REPO\REPO_Data\Managed\UnityEngine.CoreModule.dll')">C:\Program Files\Steam\steamapps\common\REPO</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\REPO</GameDir>
+
+    <ManagedDir>$(GameDir)\REPO_Data\Managed</ManagedDir>
+    <BepInExCoreDir>$(GameDir)\BepInEx\core</BepInExCoreDir>
+    <BepInExInstalled Condition="Exists('$(BepInExCoreDir)\BepInEx.dll') and Exists('$(BepInExCoreDir)\0Harmony.dll')">true</BepInExInstalled>
+    <BepInExInstalled Condition="'$(BepInExInstalled)' == ''">false</BepInExInstalled>
+
+    <!-- Ultima release oficial BepInEx 5 (win x64) usada pelo bootstrap automatico. -->
+    <BepInExVersion>5.4.23.6</BepInExVersion>
+    <BepInExSha256>6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755</BepInExSha256>
+
+    <DistDir>$(MSBuildProjectDirectory)\dist</DistDir>
+    <GamePluginDir>$(GameDir)\BepInEx\plugins</GamePluginDir>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <RestoreAdditionalProjectSources>
+      https://api.nuget.org/v3/index.json;
+      https://nuget.bepinex.dev/v3/index.json
+    </RestoreAdditionalProjectSources>
+  </PropertyGroup>
+
+  <!-- BepInEx: usa as DLLs locais do jogo quando ja instalado; caso contrario compila com BepInEx.BaseLib (NuGet). -->
+  <ItemGroup Condition="'$(BepInExInstalled)' == 'true'">
+    <Reference Include="BepInEx">
+      <HintPath>$(BepInExCoreDir)\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(BepInExCoreDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(BepInExInstalled)' != 'true'">
+    <PackageReference Include="BepInEx.BaseLib" Version="5.4.21">
+      <ExcludeAssets>runtime</ExcludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <!-- DLLs do Unity presentes em REPO_Data\Managed. -->
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(ManagedDir)\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(ManagedDir)\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(ManagedDir)\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(ManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime" Condition="Exists('$(ManagedDir)\Unity.RenderPipelines.Core.Runtime.dll')">
+      <HintPath>$(ManagedDir)\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime" Condition="Exists('$(ManagedDir)\Unity.RenderPipelines.Universal.Runtime.dll')">
+      <HintPath>$(ManagedDir)\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Valida a instalacao do jogo e instala o BepInEx automaticamente se estiver ausente. -->
+  <Target Name="EnsureBepInEx" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(ManagedDir)\UnityEngine.dll')" Text="UnityEngine.dll nao encontrado em '$(ManagedDir)'. Instale o R.E.P.O. ou passe -p:GameDir=... apontando para a pasta do jogo." />
+    <Error Condition="!Exists('$(ManagedDir)\UnityEngine.CoreModule.dll')" Text="UnityEngine.CoreModule.dll nao encontrado em '$(ManagedDir)'. Verifique a pasta do jogo (GameDir=$(GameDir))." />
+    <Error Condition="!Exists('$(ManagedDir)\UnityEngine.IMGUIModule.dll')" Text="UnityEngine.IMGUIModule.dll nao encontrado em '$(ManagedDir)'." />
+    <Error Condition="!Exists('$(ManagedDir)\UnityEngine.InputLegacyModule.dll')" Text="UnityEngine.InputLegacyModule.dll nao encontrado em '$(ManagedDir)'." />
+    <Error Condition="!Exists('$(ManagedDir)\UnityEngine.ParticleSystemModule.dll')" Text="UnityEngine.ParticleSystemModule.dll nao encontrado em '$(ManagedDir)'." />
+
+    <Exec Condition="!Exists('$(BepInExCoreDir)\BepInEx.dll') Or !Exists('$(BepInExCoreDir)\0Harmony.dll')"
+          Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\scripts\ensure-bepinex.ps1&quot; -GameDir &quot;$(GameDir)&quot; -Version &quot;$(BepInExVersion)&quot; -Sha256 &quot;$(BepInExSha256)&quot;" />
+  </Target>
+
+  <!-- Copia a DLL compilada para dist\ e para BepInEx\plugins\ do jogo. -->
+  <Target Name="CopyPluginToDestinations" AfterTargets="Build">
+    <MakeDir Directories="$(DistDir)" />
+    <MakeDir Directories="$(GamePluginDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(DistDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GamePluginDir)" />
+    <Message Importance="high" Text="[RepoPotatoMode] DLL copiada para: $(DistDir)\$(TargetFileName)" />
+    <Message Importance="high" Text="[RepoPotatoMode] DLL copiada para: $(GamePluginDir)\$(TargetFileName)" />
+  </Target>
+
+</Project>

@@ -1,0 +1,49 @@
+# ===========================================================================
+# Repo Potato Mode — somente os arquivos do mod, instaladores e site entram
+# no repositório. Este workspace também é usado localmente e contém arquivos
+# privados que nunca devem ser publicados (por isso a lista é por inclusão).
+# ===========================================================================
+/*
+
+# Arquivos e pastas do projeto público
+!/.gitattributes
+!/.gitignore
+!/.github/
+!/.github/workflows/
+!/CHANGELOG.md
+!/LICENSE
+!/NuGet.config
+!/README.md
+!/RepoPotatoMode.csproj
+!/THIRD-PARTY-NOTICES.md
+!/docs/
+!/installer/
+!/linux/
+!/scripts/
+!/src/
+!/third_party/
+
+# Build e artefatos gerados (os downloads publicados ficam em docs/downloads)
+bin/
+obj/
+build/
+dist/
+$out/
+**/bin/
+**/obj/
+**/__pycache__/
+*.py[cod]
+*.user
+*.suo
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Credenciais e arquivos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
